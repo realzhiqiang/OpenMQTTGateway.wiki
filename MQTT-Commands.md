@@ -1,5 +1,5 @@
-* update firmware
- ** home/xxxxxxx/commands/MQTTtoSYS/firmware_update
+## update firmware
+  * home/xxxxxxx/commands/MQTTtoSYS/firmware_update
 ```
 {
   "version": "test",
