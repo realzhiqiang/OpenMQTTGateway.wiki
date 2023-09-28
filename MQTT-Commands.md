@@ -1,3 +1,8 @@
+## get status
+  * home/xxxxxxx/commands/MQTTtoSYS/config
+```
+{"cmd":"status"}
+```
 ## update firmware
   * home/xxxxxxx/commands/MQTTtoSYS/firmware_update
 ```
